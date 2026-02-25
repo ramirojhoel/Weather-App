@@ -1,0 +1,12 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: linear-gradient(160deg, #e8f4fd, #d6eaf8);
+  min-height: 100vh;
+  font-family: "Arial", sans-serif;
+  color: #333;
+}

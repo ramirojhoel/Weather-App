@@ -1,0 +1,31 @@
+.card {
+  background: linear-gradient(135deg, #4a90e2, #357abd);
+  color: white;
+  border-radius: 16px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 15px rgba(74, 144, 226, 0.3);
+}
+
+.city {
+  font-size: 1.8rem;
+  margin: 0 0 0.5rem 0;
+}
+
+.description {
+  font-size: 1.2rem;
+  margin: 0 0 1rem 0;
+  opacity: 0.9;
+}
+
+.temp {
+  font-size: 3.5rem;
+  font-weight: bold;
+  margin: 0 0 0.5rem 0;
+}
+
+.wind {
+  font-size: 1rem;
+  opacity: 0.85;
+  margin: 0;
+}

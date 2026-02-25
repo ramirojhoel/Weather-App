@@ -1,0 +1,37 @@
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.date {
+  font-size: 0.85rem;
+  color: #666;
+  margin: 0 0 0.5rem 0;
+  text-transform: capitalize;
+}
+
+.icon {
+  font-size: 1.8rem;
+  margin: 0 0 0.5rem 0;
+}
+
+.max {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #e74c3c;
+  margin: 0;
+}
+
+.min {
+  font-size: 0.9rem;
+  color: #4a90e2;
+  margin: 0;
+}
